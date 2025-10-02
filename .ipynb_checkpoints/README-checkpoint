@@ -1,0 +1,51 @@
+# 🧮 Projet Calcul Symbolique avec SymPy
+
+## 📋 Description
+Projet académique démontrant l'utilisation du calcul symbolique avec la bibliothèque SymPy en Python.
+
+**Contexte :** Cours d'optimisation 
+**Date :** 2025
+
+## 🎯 Objectifs
+- Maîtriser les concepts du calcul symbolique
+- Utiliser SymPy pour résoudre des problèmes mathématiques
+- Combiner calcul formel et visualisation
+- Structurer un projet Python complet
+
+## 📁 Structure du Projet
+calcul-symbolique/
+├── calcul_symbolique.py # Script principal
+├── Calcul_Symbolique_SymPy.ipynb # Notebook Jupyter
+├── requirements.txt # Dépendances
+├── README.md # Documentation
+└── venv/ # Environnement virtuel
+
+
+## 🛠️ Installation et Utilisation
+
+### Prérequis
+- Python 3.7+
+- pip
+
+### Installation
+```bash
+# Cloner le projet
+git clone [url-du-projet]
+
+# Créer l'environnement virtuel
+python -m venv venv
+
+# Activer l'environnement
+source venv/bin/activate  # Linux/Mac
+# ou
+venv\Scripts\activate     # Windows
+
+# Installer les dépendances
+pip install -r requirements.txt
+
+#Utilisation
+# Lancer le script principal
+python calcul_symbolique.py
+
+# Ouvrir le notebook Jupyter
+jupyter notebook Calcul_Symbolique_SymPy.ipynb
